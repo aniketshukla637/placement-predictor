@@ -13,6 +13,12 @@ Ek Machine Learning based web app jo student ka CGPA aur IQ dekh kar predict kar
 - Streamlit (Web App Framework)
 - Pandas, NumPy
 
+## ▶️ How to Run
+1. Clone the repo
+2. Install dependencies: `pip install -r requirements.txt`
+3. Run the app: `streamlit run app_streamlit.py`
+
+
 ## 🚀 Live Demo
 [Yaha apna Streamlit deployed link daalna]
 
