@@ -19,9 +19,6 @@ Ek Machine Learning based web app jo student ka CGPA aur IQ dekh kar predict kar
 3. Run the app: `streamlit run app_streamlit.py`
 
 
-## 🚀 Live Demo
-[Yaha apna Streamlit deployed link daalna]
-
 ## 📊 How it Works
 1. Dataset (CGPA, IQ, Placement status) pe model train kiya gaya
 2. StandardScaler se input values scale ki gayi
